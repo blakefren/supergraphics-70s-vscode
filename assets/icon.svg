@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Warm plaster cream background -->
+  <rect width="256" height="256" fill="#F3EDE2"/>
+  <!--
+    Exact 1970s supergraphics geometry:
+    Stripe width w = 18, negative space between curves = 18 (inner radius = 9).
+    cx1 = 152, cy1 = 92;  cx2 = 104, cy2 = 164.
+    Radii from U-turn centers:
+      innermost centerline = 18 (1.0w)
+      middle centerline    = 36 (2.0w)
+      outermost centerline = 54 (3.0w)
+  -->
+  <!-- Burnt Crimson (#B8332A): outer on top-right turn (r=54), inner on bottom-left turn (r=18) -->
+  <path d="M 0 38 L 152 38 A 54 54 0 0 1 152 146 L 104 146 A 18 18 0 0 0 104 182 L 256 182"
+        fill="none" stroke="#B8332A" stroke-width="18" stroke-linecap="butt"/>
+  <!-- Tangerine (#E26D25): middle on both turns (r=36) -->
+  <path d="M 0 56 L 152 56 A 36 36 0 0 1 152 128 L 104 128 A 36 36 0 0 0 104 200 L 256 200"
+        fill="none" stroke="#E26D25" stroke-width="18" stroke-linecap="butt"/>
+  <!-- Mustard Gold (#E8B32B): inner on top-right turn (r=18), outer on bottom-left turn (r=54) -->
+  <path d="M 0 74 L 152 74 A 18 18 0 0 1 152 110 L 104 110 A 54 54 0 0 0 104 218 L 256 218"
+        fill="none" stroke="#E8B32B" stroke-width="18" stroke-linecap="butt"/>
+</svg>

@@ -1,0 +1,46 @@
+{
+  "name": "supergraphics-74",
+  "displayName": "Supergraphics '74",
+  "description": "Bold 1970s supergraphics color themes for VS Code — featuring burnt crimson, tangerine, mustard gold, and avocado green ribbon accents in Espresso Walnut Dark and Warm Plaster Light variants.",
+  "version": "0.1.0",
+  "publisher": "BlakeFrench",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color-theme",
+    "1970s",
+    "70s",
+    "supergraphics",
+    "retro",
+    "vintage",
+    "dark",
+    "light",
+    "warm"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Supergraphics '74 Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/supergraphics-74-dark.json"
+      },
+      {
+        "label": "Supergraphics '74 Light",
+        "uiTheme": "vs",
+        "path": "./themes/supergraphics-74-light.json"
+      }
+    ]
+  },
+  "scripts": {
+    "package": "npx @vscode/vsce package",
+    "publish:vscode": "npx @vscode/vsce publish",
+    "publish:ovsx": "npx ovsx publish"
+  }
+}
