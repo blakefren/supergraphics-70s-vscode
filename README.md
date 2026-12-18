@@ -1,13 +1,13 @@
 # Supergraphics '74
 
-A VS Code color theme extension inspired by bold **1970s architectural supergraphics** — sweeping stripes of burnt crimson, tangerine, mustard gold, and avocado green paired with warm walnut wood and off-white plaster walls.
+A VS Code color theme extension inspired by bold **1970s architectural supergraphics** — sweeping stripes of tangerine, mustard gold, warm tomato, and avocado green paired with warm walnut wood and off-white plaster walls.
 
 ## Included Themes
 
 - **Supergraphics '74 Dark** — Warm espresso walnut surfaces with luminous 70s ribbon accents.
 - **Supergraphics '74 Light** — Warm off-white plaster walls with crisp, high-contrast supergraphic stripes.
 
-Both variants feature bold UI chrome accents (crimson status bar, tangerine active tab stripes, mustard focus indicators, and 6-color supergraphic bracket pairs) and tuned syntax + semantic highlighting.
+Both variants feature warm UI chrome accents (tangerine primary highlights, mustard gold secondary accents, soft translucent borders, and 6-color supergraphic bracket pairs) and tuned syntax + semantic highlighting.
 
 ---
 
@@ -46,13 +46,9 @@ Restart VS Code and select the theme from `Ctrl+K Ctrl+T`.
 ## Publishing to the Marketplace
 
 1. Update `"publisher"` in `package.json` to your Marketplace publisher ID (and optionally add `"repository"`).
-2. **VS Code Marketplace:**
-   - Create a publisher at <https://marketplace.visualstudio.com/manage> and generate an Azure DevOps Personal Access Token with **Marketplace → Manage** scope.
-   - Run:
-     ```bash
-     npx @vscode/vsce login <your-publisher-id>
-     npx @vscode/vsce publish
-     ```
+2. **VS Code Marketplace (Trusted Publishing / OIDC):**
+   - Configure **Trusted Publishing** for your publisher at <https://marketplace.visualstudio.com/manage> pointing to this repo and `.github/workflows/publish.yml`.
+   - Every push to `main` automatically bumps the patch version and runs `npx @vscode/vsce publish --oidc` via GitHub Actions.
    - Once published, VS Code's built-in **Settings Sync** automatically keeps it synced across all your devices.
 3. **Open VSX Registry** *(optional, for VSCodium, Cursor, etc.)*:
    ```bash
