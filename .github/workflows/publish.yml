@@ -11,6 +11,7 @@ on:
       - "README.md"
       - "CHANGELOG.md"
       - ".vscodeignore"
+      - ".github/workflows/publish.yml"
   workflow_dispatch:
 
 jobs:
@@ -29,7 +30,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "22"
 
       - name: Auto-bump patch version
         run: |
@@ -41,7 +42,7 @@ jobs:
           git push
 
       - name: Package & verify VSIX
-        run: npx @vscode/vsce package
+        run: npx @vscode/vsce@latest package
 
       - name: Publish to VS Code Marketplace
-        run: npx @vscode/vsce publish --oidc
+        run: npx @vscode/vsce@latest publish --oidc
